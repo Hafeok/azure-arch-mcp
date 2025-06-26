@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "C:\\projects\\Azure-Architecture-MCP\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{71C949B3-493C-9DFE-AB38-19C13C100153}|src\\MCP-Server.csproj|c:\\projects\\azure-architecture-mcp\\src\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{71C949B3-493C-9DFE-AB38-19C13C100153}|src\\MCP-Server.csproj|solutionrelative:src\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{71C949B3-493C-9DFE-AB38-19C13C100153}|src\\MCP-Server.csproj|c:\\projects\\azure-architecture-mcp\\src\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71C949B3-493C-9DFE-AB38-19C13C100153}|src\\MCP-Server.csproj|solutionrelative:src\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71C949B3-493C-9DFE-AB38-19C13C100153}|src\\MCP-Server.csproj|c:\\projects\\azure-architecture-mcp\\src\\prompts\\create-pullrequest.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{71C949B3-493C-9DFE-AB38-19C13C100153}|src\\MCP-Server.csproj|solutionrelative:src\\prompts\\create-pullrequest.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71C949B3-493C-9DFE-AB38-19C13C100153}|src\\MCP-Server.csproj|c:\\projects\\azure-architecture-mcp\\src\\mcp-server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{71C949B3-493C-9DFE-AB38-19C13C100153}|src\\MCP-Server.csproj|solutionrelative:src\\mcp-server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,37 +18,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Create-Pullrequest.md",
-              "DocumentMoniker": "C:\\projects\\Azure-Architecture-MCP\\src\\Prompts\\Create-Pullrequest.md",
-              "RelativeDocumentMoniker": "src\\Prompts\\Create-Pullrequest.md",
-              "ToolTip": "C:\\projects\\Azure-Architecture-MCP\\src\\Prompts\\Create-Pullrequest.md",
-              "RelativeToolTip": "src\\Prompts\\Create-Pullrequest.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2025-06-26T15:26:28.395Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "src",
-              "DocumentMoniker": "C:\\projects\\Azure-Architecture-MCP\\src\\MCP-Server.csproj",
-              "RelativeDocumentMoniker": "src\\MCP-Server.csproj",
-              "ToolTip": "C:\\projects\\Azure-Architecture-MCP\\src\\MCP-Server.csproj",
-              "RelativeToolTip": "src\\MCP-Server.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-06-26T15:13:18.078Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\projects\\Azure-Architecture-MCP\\src\\index.js",
+              "RelativeDocumentMoniker": "src\\index.js",
+              "ToolTip": "C:\\projects\\Azure-Architecture-MCP\\src\\index.js",
+              "RelativeToolTip": "src\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-06-26T19:15:49.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\projects\\Azure-Architecture-MCP\\src\\Program.cs",
               "RelativeDocumentMoniker": "src\\Program.cs",

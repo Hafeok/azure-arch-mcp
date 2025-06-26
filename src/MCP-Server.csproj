@@ -12,4 +12,10 @@
     <PackageReference Include="ModelContextProtocol" Version="0.3.0-preview.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="index.js">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
